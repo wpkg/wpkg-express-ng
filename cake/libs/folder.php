@@ -22,7 +22,7 @@
  * Included libraries.
  *
  */
-if (!class_exists('Object')) {
+if (!class_exists('CakeObject')) {
 	require LIBS . 'object.php';
 }
 
@@ -33,7 +33,7 @@ if (!class_exists('Object')) {
  * @package       cake
  * @subpackage    cake.cake.libs
  */
-class Folder extends Object {
+class Folder extends CakeObject {
 
 /**
  * Path to Folder.

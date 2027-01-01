@@ -30,7 +30,7 @@
  * @package cake
  * @subpackage cake.cake.libs
  */
-class Object {
+class CakeObject {
 
 /**
  * A hack to support __construct() on PHP 4
@@ -258,7 +258,7 @@ class Object {
 
 /**
  * Open the persistent class file for reading
- * Used by Object::_persist()
+ * Used by CakeObject::_persist()
  *
  * @param string $name Name of persisted class
  * @param string $type Type of persistance (e.g: registry)
@@ -295,4 +295,9 @@ class Object {
 			break;
 		}
 	}
+}
+
+// Keep the legacy name on PHP 5, where it is not reserved.
+if (PHP_VERSION_ID < 70000 && function_exists('class_alias')) {
+	class_alias('CakeObject', 'Object');
 }

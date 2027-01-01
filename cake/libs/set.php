@@ -609,10 +609,10 @@ class Set {
 		}
 
 		if (!is_array($path)) {
-			if (!class_exists('String')) {
+			if (!class_exists('CakeString')) {
 				App::import('Core', 'String');
 			}
-			$path = String::tokenize($path, '.', '{', '}');
+			$path = CakeString::tokenize($path, '.', '{', '}');
 		}
 		$tmp = array();
 

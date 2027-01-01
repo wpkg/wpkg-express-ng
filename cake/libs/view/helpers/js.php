@@ -155,14 +155,14 @@ class JsHelper extends AppHelper {
 	}
 
 /**
- * Workaround for Object::Object() existing. Since Object::object exists, it does not
+ * Workaround for CakeObject::Object() existing. Since CakeObject::object exists, it does not
  * fall into call__ and is not passed onto the engine helper. See JsBaseEngineHelper::object() for
  * more information on this method.
  *
  * @param mixed $data Data to convert into JSON
  * @param array $options Options to use for encoding JSON.  See JsBaseEngineHelper::object() for more details.
  * @return string encoded JSON
- * @deprecated Remove when support for PHP4 and Object::object are removed.
+ * @deprecated Remove when support for PHP4 and CakeObject::object are removed.
  * @access public
  */
 	function object($data = array(), $options = array()) {

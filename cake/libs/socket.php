@@ -31,7 +31,7 @@ App::import('Core', 'Validation');
  * @package       cake
  * @subpackage    cake.cake.libs
  */
-class CakeSocket extends Object {
+class CakeSocket extends CakeObject {
 /**
  * Object description
  *
@@ -268,7 +268,7 @@ class CakeSocket extends Object {
 		$this->disconnect();
 	}
 /**
- * Resets the state of this Socket instance to it's initial state (before Object::__construct got executed)
+ * Resets the state of this Socket instance to it's initial state (before CakeObject::__construct got executed)
  *
  * @return boolean True on success
  * @access public
