@@ -21,7 +21,7 @@
  */
 ?>
 <?php
-class ConfigurationComponent extends Object {
+class ConfigurationComponent extends CakeObject {
 
 	var $name = 'Configuration';
 

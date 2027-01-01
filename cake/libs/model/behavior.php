@@ -32,7 +32,7 @@
  * @package       cake
  * @subpackage    cake.cake.libs.model
  */
-class ModelBehavior extends Object {
+class ModelBehavior extends CakeObject {
 /**
  * Contains configuration settings for use with individual model objects.  This
  * is used because if multiple models use this Behavior, each will use the same
@@ -143,9 +143,9 @@ class ModelBehavior extends Object {
  */
 	function onError(&$model, $error) { }
 /**
- * Overrides Object::dispatchMethod to account for PHP4's broken reference support
+ * Overrides CakeObject::dispatchMethod to account for PHP4's broken reference support
  *
- * @see Object::dispatchMethod
+ * @see CakeObject::dispatchMethod
  * @access public
  * @return mixed
  */
@@ -204,7 +204,7 @@ class ModelBehavior extends Object {
  * @package       cake
  * @subpackage    cake.cake.libs.model
  */
-class BehaviorCollection extends Object {
+class BehaviorCollection extends CakeObject {
 /**
  * Stores a reference to the attached name
  *
@@ -283,7 +283,7 @@ class BehaviorCollection extends Object {
 				if (PHP5) {
 					$this->{$name} = new $class;
 				} else {
-					$this->{$name} =& new $class;
+					$this->{$name} = new $class;
 				}
 				ClassRegistry::addObject($class, $this->{$name});
 			}

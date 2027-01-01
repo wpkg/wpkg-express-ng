@@ -26,7 +26,7 @@ App::import('Core', array('String', 'Security'));
  * @subpackage    cake.cake.libs.controller.components
  * @link http://book.cakephp.org/view/1296/Security-Component
  */
-class SecurityComponent extends Object {
+class SecurityComponent extends CakeObject {
 
 /**
  * The controller method that will be called if this request is black-hole'd
@@ -725,7 +725,7 @@ class SecurityComponent extends Object {
 			'type' => 'basic',
 			'realm' => env('SERVER_NAME'),
 			'qop' => 'auth',
-			'nonce' => String::uuid()
+			'nonce' => CakeString::uuid()
 		), array_filter($options));
 		$options = array_merge(array('opaque' => md5($options['realm'])), $options);
 	}
