@@ -1,3 +1,6 @@
+A third-party continuation with a modern PHP 8.5, CakePHP 5.4 and Docker
+Compose stack is available at https://github.com/Frenchy31/WPKG-Express-NG-RevAmped
+
 wpkgExpress-ng is a web-frontend to the WPKG software deployment system.
 wpkgExpress-ng © 2013 Probesys - Based on wpkgExpress by Brian White © 2009
 
