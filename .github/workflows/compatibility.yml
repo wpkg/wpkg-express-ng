@@ -1,0 +1,26 @@
+name: PHP compatibility
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        image: ['php:7.4.3-cli', 'php:5.6-cli']
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Run PHP compatibility smoke test
+        env:
+          PHP_IMAGE: ${{ matrix.image }}
+        run: sh tests/php-compat-smoke.sh "$PHP_IMAGE"
